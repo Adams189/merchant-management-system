@@ -12,7 +12,6 @@ A modern, full-stack merchant management application built with Django REST Fram
 ![alt text](image-1.png)
 ![alt text](image-2.png)
 
-> Added screenshots here after deployment
 
 ##  Features
 
